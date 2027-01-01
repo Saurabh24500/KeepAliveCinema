@@ -4,7 +4,7 @@
 
 KeepAliveMovie is a personal entertainment journal and community for movies, anime, anime series, and TV/web series. Users can track what they want to watch, what they have watched, ratings, progress, memories, and spoiler-aware community posts.
 
-## Current status
+## Current status....
 
 Milestones 1–3 (visual shell, auth code, and profiles/onboarding) are implemented, and the Milestone 4 discovery code is in place. The Supabase project is connected locally and the profiles migration has been applied. Successful account flows, profile reads/writes, avatar uploads, and onboarding completion still need a confirmed test account.
 
