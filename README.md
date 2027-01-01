@@ -1,4 +1,4 @@
-# KeepAliveMovie — Antigravity Starter Pack
+8# KeepAliveMovie — Antigravity Starter Pack
 
 **Tagline:** Keep the stories you love alive.
 
@@ -10,7 +10,7 @@ Milestones 1–3 (visual shell, auth code, and profiles/onboarding) are implemen
 
 Discover uses live TMDB metadata and images once `VITE_TMDB_API_KEY` is configured; without it, the page shows a setup notice. Journal and Community remain planned for later milestones.
 
-## Run locally
+## Run locally....
 
 ```powershell
 npm install
